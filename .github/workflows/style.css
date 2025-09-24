@@ -1,0 +1,127 @@
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f9fdfb;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #58cc02;
+  color: white;
+}
+
+header .logo {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.login-btn {
+  background: white;
+  color: #58cc02;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #e9fbe6;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.start-btn {
+  background: #58cc02;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1.1em;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* Lesson Cards */
+.lessons {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card button {
+  background: #58cc02;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 15px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Progress */
+.progress {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.progress-bar {
+  width: 60%;
+  margin: 0 auto;
+  height: 20px;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #58cc02;
+}
+
+/* Footer */
+footer {
+  background: #58cc02;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
